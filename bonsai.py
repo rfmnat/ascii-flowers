@@ -1,14 +1,9 @@
 """
-bonsai.py - a 3D ASCII bonsai that grows from a seed of light.
+bonsai.py - a 3D ASCII bonsai tree.
 
-The tree is a 3D point cloud (pot, pebbles, S-curved trunk, branches and
-cloud-like foliage pads). Every frame it is rotated, projected and z-buffered
-onto a character grid, so the canopy reads as rows of "bonsai bonsai ...".
-
-Timeline (loops every ~26s):
-  seed glow -> sparks spiral in -> pot forms, pebbles rain in -> trunk grows
-  -> branches -> foliage pads bloom -> hold + falling leaves -> autumn
-  -> blows away in the wind -> repeat
+A pot and pebbles appear, the trunk and branches grow, and the leaves
+fill in, written as "bonsai bonsai". Leaves fall for a bit, the tree
+turns orange, then it blows away and starts again.
 
 Controls:
   mouse drag   rotate            UP / DOWN   tilt camera

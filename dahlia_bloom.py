@@ -1,9 +1,8 @@
 """
-Dahlia in the snow - an interactive 3D ASCII dahlia.
+Dahlia in the snow - a 3D ASCII dahlia.
 
-A stem grows up, a tight bud forms, and then ring
-after ring of pointed, cupped petals unfurls from the outside in, while
-snow falls around it in 3D.
+A stem grows, a bud forms, and the petals open one ring at a time
+while it snows.
 
 Needs pygame. In Thonny: Tools > Manage packages > search "pygame" > Install.
 

@@ -1,10 +1,8 @@
 """
-Stargazer lily in the snow - an interactive 3D ASCII lily.
+Stargazer lily in the snow - a 3D ASCII lily.
 
-A stem grows up, a long green bud forms, then six broad petals open wide:
-white ruffled edges, a pink heart with a crimson stripe, dark speckles and
-a pale green throat. Rusty anthers rise on long stamens, pollen drifts up,
-and snow falls around it all in 3D.
+A stem grows, a bud forms, and it opens into a pink and white lily
+with dark spots. Pollen floats up and it snows.
 
 Needs pygame. In Thonny: Tools > Manage packages > search "pygame" > Install.
 

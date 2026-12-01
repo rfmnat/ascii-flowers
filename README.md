@@ -11,9 +11,9 @@ Each flower is a real 3D model built from thousands of points. Every frame, the 
 | | | |
 |---|---|---|
 | ![Stargazer lily](images/stargazer.png) | ![Fire lily](images/fire_lily.png) | ![Dahlia](images/dahlia.png) |
-| **`stargazer_lily.py`**: pink Stargazer lily with ruffled white edges, speckles and rusty anthers | **`lily_snow.py`**: lily with curled-back petals and drifting pollen (fire, tiger, stargazer, white and yellow) | **`dahlia_bloom.py`**: about 100 petals in 9 rings, spaced by the golden angle and opening from the outside in |
-| ![Christmas rose](images/christmas_rose.png) | ![Bonsai](images/bonsai.png) | |
-| **`christmas_rose.py`**: a Christmas rose (hellebore) pushing up through a snowdrift | **`bonsai.py`**: a bonsai that grows from a seed of light, from the pot and pebbles up to the trunk and leaf pads written in `bonsai bonsai`, then turns autumn and blows away | |
+| **`stargazer_lily.py`**: a pink and white stargazer lily | **`lily_snow.py`**: a lily with petals that curl back. Press C to switch between fire, tiger, stargazer, white and yellow | **`dahlia_bloom.py`**: a dahlia that opens one ring of petals at a time |
+| ![Christmas rose](images/christmas_rose.png) | ![Bonsai](images/bonsai.png) | ![Christmas tree](images/christmas_tree.png) |
+| **`christmas_rose.py`**: a Christmas rose growing up through the snow | **`bonsai.py`**: a bonsai that grows in its pot, turns orange, then blows away | **`christmas_tree.py`**: a Christmas tree with lights, baubles, presents and a spinning star |
 
 ## Running it
 
@@ -22,7 +22,7 @@ pip install -r requirements.txt
 python stargazer_lily.py
 ```
 
-In **Thonny**, install pygame with **Tools → Manage packages → search "pygame" → Install**, then open a file and press **F5**.
+In **Thonny**, install pygame with **Tools → Manage packages → search "pygame" → Install** (the bonsai and Christmas tree also need **numpy**, installed the same way), then open a file and press **F5**.
 
 ## Controls
 
@@ -37,9 +37,9 @@ In **Thonny**, install pygame with **Tools → Manage packages → search "pygam
 | R | Grow it again from the start |
 | Esc | Quit |
 
-### Bonsai controls
+### Bonsai and Christmas tree controls
 
-`bonsai.py` has its own controls: drag to rotate, ↑ / ↓ to tilt, Space to pause, R to restart, S to save a screenshot, Esc to quit. Run `python bonsai.py --export frames` to save every frame as a PNG.
+These two work a bit differently: drag to spin, ↑ / ↓ to tilt, Space to pause, R to restart, S to save a screenshot, Esc to quit. On the Christmas tree, the mouse wheel zooms and L changes the light pattern.
 
 ## How it works
 

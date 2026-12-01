@@ -1,9 +1,9 @@
 """
-Winter bloom - a 3D ASCII Christmas rose (hellebore) growing out of the snow.
+Winter bloom - a 3D ASCII Christmas rose.
 
-A stem pushes up through a snowdrift, a bud forms and opens into five
-broad white petals with a pink blush and a golden centre, while snow
-falls all around in 3D and slowly settles on the ground and the petals.
+A stem grows up through the snow and opens into a white flower with a
+pink tint and a yellow middle. Snow falls and settles on the ground
+and on the petals.
 
 Needs pygame. In Thonny: Tools > Manage packages > search "pygame" > Install.
 

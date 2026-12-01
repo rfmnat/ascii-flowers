@@ -1,9 +1,8 @@
 """
-Lily in the snow - an interactive 3D ASCII lily.
+Lily in the snow - a 3D ASCII lily.
 
-A stem grows up, a long bud forms, then six petals open and curl back
-(three inner, three outer), turning gold at the tips. Stamens rise, pollen
-drifts up, and snow falls around it all in 3D.
+A stem grows, a bud forms, and six petals open and curl back.
+Pollen floats up and it snows.
 
 Needs pygame. In Thonny: Tools > Manage packages > search "pygame" > Install.
 
