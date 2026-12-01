@@ -12,8 +12,8 @@ Each flower is a real 3D model built from thousands of points. Every frame, the 
 |---|---|---|
 | ![Stargazer lily](images/stargazer.png) | ![Fire lily](images/fire_lily.png) | ![Dahlia](images/dahlia.png) |
 | **`stargazer_lily.py`**: pink Stargazer lily with ruffled white edges, speckles and rusty anthers | **`lily_snow.py`**: lily with curled-back petals and drifting pollen (fire, tiger, stargazer, white and yellow) | **`dahlia_bloom.py`**: about 100 petals in 9 rings, spaced by the golden angle and opening from the outside in |
-| ![Christmas rose](images/christmas_rose.png) | | |
-| **`christmas_rose.py`**: a Christmas rose (hellebore) pushing up through a snowdrift | | |
+| ![Christmas rose](images/christmas_rose.png) | ![Bonsai](images/bonsai.png) | |
+| **`christmas_rose.py`**: a Christmas rose (hellebore) pushing up through a snowdrift | **`bonsai.py`**: a bonsai that grows from a seed of light, from the pot and pebbles up to the trunk and leaf pads written in `bonsai bonsai`, then turns autumn and blows away | |
 
 ## Running it
 
@@ -36,6 +36,10 @@ In **Thonny**, install pygame with **Tools → Manage packages → search "pygam
 | Space | Pause and play |
 | R | Grow it again from the start |
 | Esc | Quit |
+
+### Bonsai controls
+
+`bonsai.py` has its own controls: drag to rotate, ↑ / ↓ to tilt, Space to pause, R to restart, S to save a screenshot, Esc to quit. Run `python bonsai.py --export frames` to save every frame as a PNG.
 
 ## How it works
 
