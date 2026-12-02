@@ -14,6 +14,8 @@ Each flower is a real 3D model built from thousands of points. Every frame, the 
 | **`stargazer_lily.py`**: a pink and white stargazer lily | **`lily_snow.py`**: a lily with petals that curl back. Press C to switch between fire, tiger, stargazer, white and yellow | **`dahlia_bloom.py`**: a dahlia that opens one ring of petals at a time |
 | ![Christmas rose](images/christmas_rose.png) | ![Bonsai](images/bonsai.png) | ![Christmas tree](images/christmas_tree.png) |
 | **`christmas_rose.py`**: a Christmas rose growing up through the snow | **`bonsai.py`**: a bonsai that grows in its pot, turns orange, then blows away | **`christmas_tree.py`**: a Christmas tree with lights, baubles, presents and a spinning star |
+| ![Lotus](images/lotus.png) | | |
+| **`lotus_bloom.py`**: a lotus that forms from a swirl of petals, with petals circling it once it opens | | |
 
 ## Running it
 
