@@ -5,7 +5,7 @@ A stem grows up through the snow and opens into a white flower with a
 pink tint and a yellow middle. Snow falls and settles on the ground
 and on the petals.
 
-Needs pygame. In Thonny: Tools > Manage packages > search "pygame" > Install.
+Needs pygame. Install it through your IDE, or run: pip install pygame
 
 Controls
   Drag with mouse ..... spin / tilt the flower

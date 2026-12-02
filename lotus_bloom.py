@@ -6,7 +6,7 @@ its stem above round lily pads, then opens ring by ring: wide outer petals
 first, the inner ones last, around a golden seed pod. Once it's open,
 loose petals keep circling and tumbling around it in 3D.
 
-Needs pygame. In Thonny: Tools > Manage packages > search "pygame" > Install.
+Needs pygame. Install it through your IDE, or run: pip install pygame
 
 Controls
   Drag with mouse ..... spin / tilt the flower

@@ -24,7 +24,7 @@ pip install -r requirements.txt
 python stargazer_lily.py
 ```
 
-In your IDE, install pygame, (the bonsai and Christmas tree also need **numpy**, installed the same way), then open a file and press **F5**.
+In your IDE, install pygame (the bonsai and Christmas tree also need **numpy**, installed the same way), then open a file and run it.
 
 ## Controls
 

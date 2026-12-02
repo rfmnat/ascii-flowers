@@ -4,7 +4,7 @@ Lily in the snow - a 3D ASCII lily.
 A stem grows, a bud forms, and six petals open and curl back.
 Pollen floats up and it snows.
 
-Needs pygame. In Thonny: Tools > Manage packages > search "pygame" > Install.
+Needs pygame. Install it through your IDE, or run: pip install pygame
 
 Controls
   Drag with mouse ..... spin / tilt the flower

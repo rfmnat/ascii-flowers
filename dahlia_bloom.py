@@ -4,7 +4,7 @@ Dahlia in the snow - a 3D ASCII dahlia.
 A stem grows, a bud forms, and the petals open one ring at a time
 while it snows.
 
-Needs pygame. In Thonny: Tools > Manage packages > search "pygame" > Install.
+Needs pygame. Install it through your IDE, or run: pip install pygame
 
 Controls
   Drag with mouse ..... spin / tilt the flower

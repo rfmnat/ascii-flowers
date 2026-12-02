@@ -4,7 +4,7 @@ Stargazer lily in the snow - a 3D ASCII lily.
 A stem grows, a bud forms, and it opens into a pink and white lily
 with dark spots. Pollen floats up and it snows.
 
-Needs pygame. In Thonny: Tools > Manage packages > search "pygame" > Install.
+Needs pygame. Install it through your IDE, or run: pip install pygame
 
 Controls
   Drag with mouse ..... spin / tilt the flower
